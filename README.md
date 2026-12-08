@@ -196,6 +196,7 @@
 -   [Find My Moat](https://findmymoat.com/) - Investing Tools Directory
 -   [CalcFi](https://calcfi.app/) - 312+ free financial calculators (compound interest, FIRE number, retirement, investment returns, tax brackets). No signup, no ads.
 -   [FinancialData.Net](https://financialdata.net/) - Financial datasets (stock market data, financial statements, sustainability data, and more).
+-   [FreeOptionScreener Daily](https://freeoptionscreener.com/daily) - Two free lists of US-listed options, updated each trading day. The cash-secured put list shows bid/ask, delta and breakeven for each contract. The LEAPS call list shows long-dated calls with breakeven, the price to beat the stock, and leverage after dividends. Free [options guides](https://freeoptionscreener.com/docs) explain how each strategy works and what can go wrong.
 
 ---
 
